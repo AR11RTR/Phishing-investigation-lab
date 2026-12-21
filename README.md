@@ -14,11 +14,11 @@ Investigation steps:
 5. Extracted the link from HTML by searching for 'href', and noted the domain, zzdzw.com, without visiting it.
 
 Findings: 
-The FROM address claims to be Binance, but the email failed authentication. SPF and DKIM both returned none, so there was no proof it came from Binance's servers. DMARC failed. This strongly suggests the sender address was spoofed.
+* The FROM address claims to be Binance, but the email failed authentication. SPF and DKIM both returned none, so there was no proof it came from Binance's servers. DMARC failed. This strongly suggests the sender address was spoofed.
 
-Body: urgent language, saying account information has expired and withdrawals are disabled. Prompting urgency. 
+* Body: urgent language, saying account information has expired and withdrawals are disabled. Prompting urgency. 
 Generic greeting, no real name. Those are social engineering indicators
 
-Link: the button points to zzdzw.com which has nothing to do with Binance.
+* Link: the button points to zzdzw.com which has nothing to do with Binance.
 
 Verdict: COMING SOON!
